@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css" />
+    <link rel="stylesheet" href="home.css" />
+  </head>
+  <body>
+    <div class="app">
+      <div class="form-container">
+        <div class="circle"></div>
+        <div class="login">
+          <div class="title">
+            <div class="container">
+              <h1>Digital chat</h1>
+              <p>Share Your smile with your friends</p>
+              <p class="coffee">🍵</p>
+              <p>Enjoy</p>
+            </div>
+          </div>
+          <div class="form-wrapper">
+            <div class="form">
+              <h1>Enter Chat Room</h1>
+              <div class="input-field">
+                <input type="text" placeholder="Name" />
+                <button>Continue</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="app-container hidden">
+        <div class="chat-room">
+          <div class="grid-container">
+            <div class="header">
+              <h1>Chat Room</h1>
+              <button>LEAVE</button>
+            </div>
+            <div class="users">
+              <h2>Users</h2>
+              <!-- <div class="user">
+                <div class="icon">SA</div>
+                <p>ven</p>
+              </div>
+              <div class="user">
+                <div class="icon">VE</div>
+                <p>ven</p>
+              </div> -->
+            </div>
+            <div class="chat-container">
+              <!-- <div class="update-message">ven has joined</div> -->
+              <!-- <div class="message-con my-message">
+                <div class="icon">VE</div>
+                <div class="message">
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Unde
+                  porro provident beatae corrupti? Nemo, libero?
+                </div>
+              </div> -->
+              <!-- <div class="update-message">ven has lefted</div>
+              <div class="message-con oth-message">
+                <div class="icon">SA</div>
+                <div class="message">bye</div>
+              </div> -->
+            </div>
+            <div class="input">
+              <input type="text" placeholder="Type a message here" />
+              <button>🏹</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="/code.js"></script>
+  </body>
+</html>

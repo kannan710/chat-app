@@ -1,0 +1,122 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+.circle::after {
+    content: '';
+    width: 700px;
+    height: 700px;
+    border-radius: 50%;
+    position: absolute;
+    background-color: rgb(173, 73, 219);
+    left: -100px;
+    top: -400px;
+}
+
+.form-container{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(162, 229, 236);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+    .login {
+        width: 50vw;
+        height: 80vh;
+        display: flex;
+        border-radius: 8px;
+        overflow: hidden;
+        box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.18);
+        z-index: 1;
+
+        .title {
+            flex: 4;
+            background-color: rgb(157, 64, 218);
+            background: linear-gradient(to bottom, rgb(55, 225, 219), rgb(55, 165, 225), rgb(157, 64, 218));
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            .container {
+                text-align: center;
+                display: flex;
+                flex-direction: column;
+                gap: 20px;
+
+                h1 {
+                    margin-bottom: 30px;
+                    letter-spacing: 5px;
+                }
+                .coffee {
+                    font-size: 50px;
+                }
+                :last-child {
+                    font-size: 18px;
+                    font-weight: 200;
+                    letter-spacing: 8px;
+                }
+            }
+        }
+
+        .form-wrapper {
+            flex: 6;
+            background-color: white;
+            height: 100%;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            .form {
+                height: 75%;
+                width: 80%;
+                text-align: center;
+                display: flex;
+                flex-direction: column;
+                justify-content: space-around;
+
+                h1 {
+                    color: rgb(55, 225, 219);
+                }
+
+                .input-field {
+                    display: flex;
+                    flex-direction: column;
+                    gap: 50px;
+
+                    input {
+                        border: none;
+                        border-bottom: 5px rgba(89, 86, 86, 0.158) solid;
+                        height: 50px;
+                        font-size: 100%;
+                    }
+
+                    button {
+                        width: 100%;
+                        height: 40px;
+                        border: none;
+                        color: white;
+                        background: linear-gradient(to right, rgb(55, 225, 219), rgb(55, 165, 225), rgb(157, 64, 218));
+                        border-radius: 5px;
+                        cursor: pointer;
+                    }
+                    button:hover {
+                        width: 100%;
+                        height: 40px;
+                        border: none;
+                        color: white;
+                        background: linear-gradient(to right, rgb(55, 225, 219), rgb(55, 165, 225), rgb(157, 64, 218));
+                        border-radius: 5px;
+                        cursor: pointer;
+                        box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.4);
+                    }
+                }
+            }
+        }
+    }
+}
+
